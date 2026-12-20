@@ -1,6 +1,6 @@
-package com.marmon.paymentservice.controllerTests;
+package com.marmon.accountservice.controllerTests;
 
-import com.marmon.paymentservice.controller.PingController;
+import com.marmon.accountservice.controller.PingController;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
