@@ -1,0 +1,8 @@
+# application.yml
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/accounts
+    username: postgres
+  jpa:
+    hibernate:
+      ddl-auto: validate

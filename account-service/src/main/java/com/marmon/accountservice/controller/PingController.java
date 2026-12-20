@@ -1,4 +1,4 @@
-package com.marmon.paymentservice.controller;
+package com.marmon.accountservice.controller;
 
 import org.springframework.boot.SpringBootVersion;
 import org.springframework.web.bind.annotation.GetMapping;
